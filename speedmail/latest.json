@@ -4,7 +4,7 @@
   "platforms": {
     "darwin-aarch64": {
       "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ3NmVlVHMnVDOWNscUkrK0xramRib0ZlUjUvaSswNGdxTUx5NEt4cStqVXcvSjVueitzV1F1VjJUWi9zSGk5Uk9RQkZRU0JzY2xNRzRpZ0Nmcnc5S0F0NmJaMHh0aXdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTY2ODc5CWZpbGU6c3BlZWRtYWlsLTEuMi4wLW1hY29zLWFybTY0LmFwcC50YXIuZ3oJdmVyc2lvbjoxLjIuMApVQVUrV1FJWTUzejJBYXU0a2F3RGRPeDJLUXlyL0NmR21mQWx5ejdKRFkvaFZpc3NXSzFLUG1RR25iUUR1NG91UUtWNGZRZVVkT0dXWkxvTGN3U0NCQT09Cg==",
-      "url": "https://raw.githubusercontent.com/robertwang-gh/apps-releases/main/speedmail/1.2.0/speedmail-1.2.0-macos-arm64.app.tar.gz"
+      "url": "https://raw.githubusercontent.com/robertwgh/apps-releases/main/speedmail/1.2.0/speedmail-1.2.0-macos-arm64.app.tar.gz"
     }
   }
 }
