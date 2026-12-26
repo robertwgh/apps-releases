@@ -1,9 +1,8 @@
 # Desktop downloads
 
-Each app has its own folder. Choose an app and a version, then select **Download raw file** for your platform. Installation and update availability vary by app.
-
 | App | Downloads |
 | --- | --- |
-| speedmail | [Mac installers and Windows availability](speedmail/) |
+| [Piko Mail](pikomail/) | [Download 1.3.0 for Mac with Apple silicon](https://raw.githubusercontent.com/robertwgh/apps-releases/main/pikomail/1.3.0/pikomail-1.3.0-macos-arm64.dmg) · [Installation and updates](pikomail/) |
+| Speedmail | [Earlier Mac installers and Windows availability](speedmail/) |
 
-Each published version has its own directory. The per-app `latest.json` points to the current signed Mac update. Files ending in `.app.tar.gz` and `.sig` are for the updater. For a first Mac installation, use the DMG. The repository contains no private source checkout.
+For a first installation, use the linked Piko Mail DMG. The app checks `latest.json` and verifies the downloaded update using the signature in that file.
