@@ -1,0 +1,10 @@
+{
+  "version": "1.0.0",
+  "pub_date": "2026-12-26T12:08:11+00:00",
+  "platforms": {
+    "darwin-aarch64": {
+      "url": "https://raw.githubusercontent.com/robertwgh/apps-releases/main/voiceflow/1.0.0/VoiceFlow-1.0.0-macos-arm64.dmg",
+      "sha256": "12a8216b263ab4deebf46478d8dd642b56d5958e6543327f16808f5276e20b0d"
+    }
+  }
+}
