@@ -1,10 +1,10 @@
 {
-  "version": "1.3.2",
-  "pub_date": "2026-12-28T06:23:42+00:00",
+  "version": "1.3.3",
+  "pub_date": "2027-01-01T17:46:12+00:00",
   "platforms": {
     "darwin-aarch64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ3NmVlVHMnVDOVUxMDRPY24xTDRNRzc3N2VmNnBYaEZuNjZlSVJvZk5lVlA1bjdId3dza3pySFVLN0dYU211S1dVbFBOWTJrVVJMWmlnL2RGdDhIZnNmVCtaaEVMRFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NDM5MDIwCWZpbGU6cGlrb21haWwtMS4zLjItbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4yCmdiTk1DU0J2OFRibHdYc3hBTVR2U2JkMmdjNlh6OEQzZXJja3dRS3NUYTkzYStObW91emR6S1BRYmFWczNWbHJGWVJFdWlVcDJZeEhtNFlkSlZ6MEFBPT0K",
-      "url": "https://raw.githubusercontent.com/robertwgh/apps-releases/main/pikomail/1.3.2/pikomail-1.3.2-macos-arm64.app.tar.gz"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRQ3NmVlVHMnVDOVU0M3lhaVdpQ2wwSHJWZ29xSisrdTB6NU15c0x0QnQvR1ZlRkdkRTh5bG9CWm1Qb0drVUUzM1gyOEtrRFJ5dlAvbkh1V2FmbjFMK3M0bFlmOHZjbnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODI1NTcxCWZpbGU6cGlrb21haWwtMS4zLjMtbWFjb3MtYXJtNjQuYXBwLnRhci5negl2ZXJzaW9uOjEuMy4zCjd5VjRQU2tuSVphc0dmUU9sbUFMWkhrU01TUmRTTXR5d3E4T3hHRE15TUF0MTJTUGZRejhwRi9sN1pML1NNbnRUTldKYW4yaVM5WXAwemxnWjQ5NkNBPT0K",
+      "url": "https://raw.githubusercontent.com/robertwgh/apps-releases/main/pikomail/1.3.3/pikomail-1.3.3-macos-arm64.app.tar.gz"
     }
   }
 }
